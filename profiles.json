@@ -1,0 +1,48 @@
+{
+  "https://nfc.ethglobal.com/?av=A02.03.000158.1F49A48B&v=01.G1.000050.C8FDEE3B&pk1=046D437F733A8EC4AEE42263DE6D3B9FE207643176E0C860988C983472C2CEB3178E36B17C72389BDDC9D45A185946E4D8550600715B4012931F36435C88F8B176&latch1=16BB0324F47A35D30442D1603697457A0E8478E7020D81BAA32A07C84650823E&cmd=0000&res=00": {
+    "uuid": "1d7s7pl",
+    "attendeeTypes": [
+      "hacker"
+    ],
+    "user": {
+      "name": "Ankush Singh",
+      "title": "Software Engineer",
+      "bio": "19yo, loves building and breaking stuff, geek.",
+      "avatar": {
+        "fullUrl": "https://ethglobal.b0bd725bc77a3ea7cd3826627d01fcb6.r2.cloudflarestorage.com/users/kiw68/images/oz.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=dd28f7ba85ca3162a53d5c60b5f3dd05%2F20250928%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20250928T093517Z&X-Amz-Expires=3600&X-Amz-Signature=65fe04dc364102da255439fcff6778b05a08daf21ee3f1c4c58361b2b039a1a4&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+      },
+      "gender": "M"
+    },
+    "location": {
+      "lat": 28.55669981714742,
+      "lng": 77.04454261348181,
+      "acc": 62
+    },
+    "points": 0,
+    "lastUpdated": "2025-09-28T09:36:04.764Z",
+    "cached": true
+  },
+  "https://nfc.ethglobal.com/?av=A02.03.000158.1F49A48B&v=01.G1.000050.C8FDEE3B&pk1=045DF76DBD987AA1A427E7398A52A2D693102BE97B7BBA32BD372411123FD63C00ADCE36F2B545052F21405F77890C5B6DDA0DEAB925F161CB2764848084870172&latch1=26B17F6B586C5A6C265876608DB3DD08EED6FCB7F268F9F0F0DE2AC8FFE30DAA&cmd=0000&res=00": {
+    "uuid": "1g7am2r",
+    "attendeeTypes": [
+      "hacker"
+    ],
+    "user": {
+      "name": "Karan Singh",
+      "title": null,
+      "bio": null,
+      "avatar": {
+        "fullUrl": "https://ethglobal.b0bd725bc77a3ea7cd3826627d01fcb6.r2.cloudflarestorage.com/users/3jajg/images/1758959561089_1000008853.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=dd28f7ba85ca3162a53d5c60b5f3dd05%2F20250928%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20250928T093230Z&X-Amz-Expires=3600&X-Amz-Signature=cb1f031eadf27614fc9dd360f4db29c33d98dcaa27c343d67ba683bc2e628b27&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+      },
+      "gender": "F"
+    },
+    "location": {
+      "lat": 28.55663636404268,
+      "lng": 77.04466032662457,
+      "acc": 81
+    },
+    "points": 0,
+    "lastUpdated": "2025-09-28T09:35:37.470Z",
+    "cached": true
+  }
+}
